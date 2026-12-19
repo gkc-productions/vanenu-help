@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Vanenu Help</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#282126;--accent:#a3342c;--line:#dcd5cc}
+body{margin:0;background:#faf8f4;color:var(--ink);font:1.075rem/1.65 system-ui,sans-serif;overflow-wrap:anywhere}
+header,main{width:min(100% - 2.5rem,46rem);margin:auto}
+header,nav,.brand{display:flex;align-items:center;gap:1.3rem;flex-wrap:wrap}
+header{justify-content:space-between;border-bottom:1px solid var(--line);padding:1.15rem 0;row-gap:.2rem}
+a{color:var(--accent);text-underline-offset:.22em}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:.25rem}
+.brand{gap:.5rem;text-decoration:none;font-size:1.4rem;font-weight:820;letter-spacing:-.06em;color:var(--ink)}
+.brand:before{content:"";width:1rem;height:.92rem;border:.3rem solid;border-bottom:0;border-radius:1rem 1rem 0 0;background:linear-gradient(#bf4d49,#bf4d49) no-repeat center bottom/.45rem .68rem}
+nav{font-size:.97rem;font-weight:600}
+nav a,.brand{padding:.6rem 0}
+main{padding:clamp(2rem,6vw,4rem) 0 6rem}
+h1,h2{letter-spacing:-.048em;line-height:1.1;text-wrap:balance}
+h1{margin:0 0 1.2rem;font-size:clamp(2.2rem,6vw,3.55rem)}
+h2{font-size:1.55rem;margin:2.4rem 0 .8rem;padding-top:1.75rem;border-top:1px solid var(--line)}
+p{margin:0 0 1.05rem}
+h1+p{font-size:1.2rem;color:#5c5054}
+.home h1{font-size:clamp(2.55rem,8vw,5rem);line-height:1.02;letter-spacing:-.07em;margin:1.5rem 0}
+.home span{color:var(--accent)}
+.choice{display:grid;grid-template-columns:1fr auto;align-items:center;gap:.2rem 1rem;border-top:1px solid var(--line);padding:1.4rem 0;text-decoration:none}
+.choice strong{font-size:1.4rem;letter-spacing:-.035em}
+.choice small{grid-column:1;font-size:1rem;color:var(--ink)}
+.choice:after{content:"→";font-size:1.75rem;grid-column:2;grid-row:1/3}
+.choice:hover strong{text-decoration:underline}
+.home p{margin-bottom:3rem}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="./">Vanenu</a>
+<nav aria-label="Help"><a href="support/">Support</a><a href="privacy_policy/">Privacy Policy</a></nav>
+</header>
+<main>
+<div class="home">
+<h1>Plan the way in.<br><span>Meet after.</span></h1>
+<p>Help with event plans, pickup and privacy in Vanenu.</p>
+<a class="choice" href="support/"><strong>Get help</strong><small>Plan your arrival, open a meeting link or find a saved copy.</small></a>
+<a class="choice" href="privacy_policy/"><strong>Privacy Policy</strong><small>Learn what stays on your device, what you share and how to remove it.</small></a>
+</div>
+</main>
+</body></html>
